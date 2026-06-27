@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <style>
+        body { background-color: #1a1a1a; text-align: center; font-family: sans-serif; }
+        .btn { display: block; width: 90%; padding: 15px; margin: 10px auto; 
+               border-radius: 12px; border: none; font-size: 18px; color: white; font-weight: bold; }
+        .c1 { background-color: #e63946; }
+        .c2 { background-color: #457b9d; }
+        .c3 { background-color: #2a9d8f; }
+    </style>
+</head>
+<body>
+    <h2 style="color:white;">اختر الخدمة</h2>
+    <button class="btn c1" onclick="Telegram.WebApp.sendData( whatsapp )">واتساب</button>
+    <button class="btn c2" onclick="Telegram.WebApp.sendData( telegram )">تليجرام</button>
+    <button class="btn c3" onclick="Telegram.WebApp.sendData( instagram )">انستقرام</button>
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+</body>
+</html>
